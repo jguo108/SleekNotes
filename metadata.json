@@ -1,0 +1,5 @@
+{
+  "name": "SleekNotes",
+  "description": "A modern, simple, and sleek note-taking application powered by Supabase.",
+  "requestFramePermissions": []
+}
